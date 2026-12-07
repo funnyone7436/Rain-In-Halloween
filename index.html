@@ -2,8 +2,8 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Purple Mountains (R3F)</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>🌧️ Jump For Heavy Halloween Rain</title>
     <style>
 	html, body, #root {
 	  height: 100%;
@@ -52,6 +52,22 @@
 	}
 	#github-note a:hover {
 	  text-decoration: underline;
+	}
+
+	@media (max-width: 767px) {
+	  #github-note {
+	    top: calc(12px + env(safe-area-inset-top));
+	    bottom: auto;
+	    right: 12px;
+	    font-size: 11px;
+	  }
+	  .brand {
+	    bottom: calc(12px + env(safe-area-inset-bottom));
+	    font-size: clamp(13px, 3.8vw, 16px);
+	    padding: 8px 14px;
+	    max-width: calc(100vw - 24px);
+	    white-space: nowrap;
+	  }
 	}
 
 

@@ -1727,12 +1727,12 @@ export default function App() {
 
 
   return (
-    <>
+    <div style={{ width: '100vw', height: '100dvh', minHeight: '100%', position: 'relative', touchAction: 'none' }}>
 	{/* MediaPipe Pose movement detector */}
 	<MotionDetector onChange={setMotionValue} />
 	<div style={{
 	  position: 'fixed',
-	  top: 12,
+	  top: 'calc(12px + env(safe-area-inset-top))',
 	  left: 12,
 	  background: 'rgba(0,0,0,0.55)',
 	  color: '#ffe98a',
@@ -1910,6 +1910,6 @@ export default function App() {
 			maxPolarAngle={Math.PI * 1.6}  
         />
       </Canvas>
-    </>
+    </div>
   )
 }
