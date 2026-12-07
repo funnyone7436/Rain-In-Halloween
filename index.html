@@ -2,8 +2,8 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Purple Mountains (R3F)</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>🌧️ Jump For Heavy Halloween Rain</title>
     <style>
 	html, body, #root {
 	  height: 100%;
@@ -54,9 +54,25 @@
 	  text-decoration: underline;
 	}
 
+	@media (max-width: 767px) {
+	  #github-note {
+	    top: calc(12px + env(safe-area-inset-top));
+	    bottom: auto;
+	    right: 12px;
+	    font-size: 11px;
+	  }
+	  .brand {
+	    bottom: calc(12px + env(safe-area-inset-bottom));
+	    font-size: clamp(13px, 3.8vw, 16px);
+	    padding: 8px 14px;
+	    max-width: calc(100vw - 24px);
+	    white-space: nowrap;
+	  }
+	}
+
 
     </style>
-    <script type="module" crossorigin src="/Rain-In-Halloween/assets/index-DFZMShjG.js"></script>
+    <script type="module" crossorigin src="/Rain-In-Halloween/assets/index-DbfyOy0U.js"></script>
   </head>
   <body>
     <div class="brand">Jump For Heavy Halloween Rain</div>
@@ -64,6 +80,6 @@
 	  🔐 No worries, just fun!<br>
 	  🔍 <a href="https://github.com/funnyone7436/Rain-In-Halloween" target="_blank">View the full source on GitHub</a>
 	</div>
-    <div id="root"></div>
+    <div id="root"></div>
   </body>
 </html>
